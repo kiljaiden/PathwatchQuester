@@ -291,8 +291,9 @@ function R:Items(items)
 		b:ClearAllPoints(); b:SetPoint("RIGHT", it.linea, "LEFT", -4, 0)
 		b:SetScale(self.f:GetEffectiveScale() / UIParent:GetEffectiveScale())
 		b:Show()
-		local start, dur, en = GetQuestLogSpecialItemCooldown and GetQuestLogSpecialItemCooldown(it.indice)
-		if start and b.cd.SetCooldown then b.cd:SetCooldown(start, dur) end
+		local start, dur                                 -- sin «a and f()»: solo dejaría pasar el primer valor y dur sería nil
+		if GetQuestLogSpecialItemCooldown then start, dur = GetQuestLogSpecialItemCooldown(it.indice) end
+		if start and dur and b.cd.SetCooldown then b.cd:SetCooldown(start, dur) end
 	end
 	for i = #items + 1, #self.items do self.items[i]:Hide(); self.items[i]:ClearAllPoints() end
 end
@@ -308,3 +309,19 @@ P.On("PLAYER_REGEN_ENABLED", function()
 	if R.pendienteBlizz then Blizzard() end
 	if R.pendienteItems then R:Items(R.pendienteItems) end
 end)
+
+-- Sitios de las ventanas flotantes: JaidenUI+ los lee y los reparte para que nada se pise.
+-- Cada uno: { id, nombre, ctx = "siempre"|"banda"|"jcj"|"mundo", w, h, marco(), esc(), leer(), poner(pos) }; pos = { punto, relativo, x, y } o nil (de serie)
+do
+	local E = _G.WargamesEstilo or {}; _G.WargamesEstilo = E; E.sitios = E.sitios or {}
+	E.sitios.PathwatchQuester = function()
+		if not P.db then return {} end
+		local r, f = P.db.rastreador, P.db.flecha
+		return {
+			{ id = "rastreador", nombre = "Rastreador de misiones", ctx = "siempre", w = r.ancho or 250, h = 300, marco = function() return R.f end, esc = function() return r.escala or 1 end,
+				leer = function() return r.pos end, poner = function(p) r.pos = p; R:Colocar() end },
+			{ id = "flecha", nombre = "Flecha de misión", ctx = "mundo", w = 220, h = 110, marco = function() return ns.F and ns.F.f end, esc = function() return f.escala or 1 end,
+				leer = function() return f.pos end, poner = function(p) f.pos = p; if ns.F then ns.F:Colocar() end end },
+		}
+	end
+end

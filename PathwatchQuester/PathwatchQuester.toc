@@ -2,7 +2,7 @@
 ## Title: Pathwatch Quester
 ## Notes: Misiones en el mapa y el minimapa, rastreador con distancias, flecha hasta el objetivo, tooltips, diario por zonas con cadenas y buscador, registro del viaje y progreso del grupo. Base de datos propia en español. /pwq
 ## Author: Creado por Don Arequipa - Líder de la Comunidad Wargames
-## Version: 1.1.1
+## Version: 1.1.2
 ## X-License: Todos los derechos reservados (ver LICENCIA.txt)
 ## IconTexture: Interface\AddOns\PathwatchQuester\Media\Logo
 ## RequiredDeps: PathwatchQuester_Datos
