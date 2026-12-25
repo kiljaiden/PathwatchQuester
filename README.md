@@ -11,6 +11,10 @@ Te enseña qué misiones hay, dónde cumplirlas y adónde ir después, todo en e
 > [!NOTE]
 > **[Descargar la versión 1.1.1](https://github.com/kiljaiden/PathwatchQuester/releases/latest)**
 
+<p align="center">
+  <img src="captura.png" alt="Pathwatch Quester en el juego" width="900">
+</p>
+
 ## Funciones
 
 ### Mapa y minimapa
