@@ -1,0 +1,30 @@
+## Interface: 30300
+## Title: Pathwatch Quester
+## Notes: Misiones en el mapa y el minimapa, rastreador con distancias, flecha hasta el objetivo, tooltips, diario por zonas con cadenas y buscador, registro del viaje y progreso del grupo. Base de datos propia en español. /pwq
+## Author: Creado por Don Arequipa - Líder de la Comunidad Wargames
+## Version: 1.1.1
+## X-License: Todos los derechos reservados (ver LICENCIA.txt)
+## IconTexture: Interface\AddOns\PathwatchQuester\Media\Logo
+## RequiredDeps: PathwatchQuester_Datos
+## SavedVariables: PathwatchQuesterDB
+## SavedVariablesPerCharacter: PathwatchQuesterCharDB
+## X-Category: Quests
+
+Canal.lua
+Letra.lua
+Kit.lua
+Nucleo.lua
+BD.lua
+Logica.lua
+Estado.lua
+Marcas.lua
+Posicion.lua
+Mapa.lua
+Minimapa.lua
+Flecha.lua
+Rastreador.lua
+Tooltips.lua
+Auto.lua
+Grupo.lua
+Aprender.lua
+Ventana.lua

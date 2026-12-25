@@ -1,0 +1,28 @@
+## Interface: 30300
+## Title: Pathwatch Quester |cff8a8a8a(datos)|r
+## Notes: Base de datos de Pathwatch Quester: misiones, PNJ, objetos y zonas de WotLK en español.
+## Author: Creado por Don Arequipa - Líder de la Comunidad Wargames
+## Version: 1.1.0
+## X-Licencia: datos de AzerothCore (AGPL-3.0)
+
+Inicio.lua
+Zonas.lua
+Misiones_1.lua
+Misiones_2.lua
+PNJ_1.lua
+PNJ_2.lua
+ObjetosMundo.lua
+Objetos.lua
+Exploracion.lua
+Instancias.lua
+Categorias.lua
+Areas.lua
+AreasZona.lua
+XP.lua
+Oficios.lua
+Facciones.lua
+Extras.lua
+Ingles_Misiones.lua
+Ingles_PNJ.lua
+Ingles_ObjetosMundo.lua
+Ingles_Objetos.lua
